@@ -1,17 +1,50 @@
 package dmtr.ivnv;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.ArrayList;
+import java.util.List;
+
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Zvorova, nadoel!");
+        Human dima = new Human(
+                "Chelics",
+                23,
+                false
+        );
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+//        System.out.println(dima);
+//        dima = dima.incrementAge();
+//        System.out.println(dima);
+
+        int hours = 12;
+        String hello = "Hello";
+
+        List<String> lectures = new ArrayList<>();
+        lectures.add("git");
+        lectures.add("java");
+        lectures.add("files");
+        lectures.add("junit");
+
+        dima.printSomeValues(hours, hello, lectures);
+        System.out.println("After method hours: " + hours);
+
+
+//        System.out.println("Name: " + dima.name);
+//        System.out.println("Age: " + dima.age);
+//        System.out.println("Cute: " + dima.isCute);
+//        System.out.println(">>>>>>>>>>>>>>>");
+//
+//        dima.name = "Dmitry";
+//        dima.age = 31;
+//        dima.isCute = true;
+//
+//        System.out.println("Name: " + dima.name);
+//        System.out.println("Age: " + dima.age);
+//        System.out.println("Cute: " + dima.isCute);
+//
+//        System.out.println(">>>>>>>>>>>>>>>");
+//
+//        dima.setName("Georgio");
+//        dima.setAge(40);
+//        dima.setCute(false);
     }
 }
